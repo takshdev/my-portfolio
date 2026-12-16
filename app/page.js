@@ -57,21 +57,21 @@ const projects = [
     title: 'Freshify — Online Grocery Store',
     description: 'A full-stack grocery store built with ASP.NET Core MVC, C#, Entity Framework Core, SQL Server, and Bootstrap. Customers can browse groceries, manage their cart, and place cash-on-delivery orders. The admin dashboard manages products, categories, orders, payments, and reviews.',
     image: '/images/freshify.png',
-    github: 'https://github.com/Taksh1213/Freshify',
+    github: 'https://github.com/takshdev/Freshify',
     category: 'fullstack',
   },
   {
     title: 'Weather Dashboard',
     description: 'Frontend built with React.js, backend with Node.js and Express. Features live weather forecasts using weather API and live news updates with news API. Includes responsive design, live search, animated weather cards, and mobile-friendly UI.',
     image: '/images/weather-dashboard.webp',
-    github: 'https://github.com/Taksh1213/weather-dashboard',
+    github: 'https://github.com/takshdev/weather-dashboard',
     category: 'frontend',
   },
   {
     title: 'Expense Tracker',
     description: 'Backend built with Node.js, Express.js, MongoDB, and cookies for session management. Frontend developed with Next.js, CSS, and Tailwind CSS. Users can create profiles, track income and expenses, view real-time charts, analyze spending patterns, and see detailed expense analytics.',
     image: '/images/expense-tracker.webp',
-    github: 'https://github.com/Taksh1213/expense-tracker-frontend',
+    github: 'https://github.com/takshdev/expense-tracker-frontend',
     liveDemo: 'https://expense-tracker-taksh.vercel.app/',
     category: 'fullstack',
   },
@@ -79,7 +79,7 @@ const projects = [
     title: 'Hotel Management System',
     description: 'Full-stack MERN app with Node.js, Express.js, MongoDB backend and Next.js frontend. Features admin panel with complete CRUD operations for hotel management. User dashboard for browsing and booking hotels. Integrated Stripe API for secure online payment processing and booking confirmation.',
     image: '/images/hotel-managment.webp',
-    github: 'https://github.com/Taksh1213/hotel-frontend',
+    github: 'https://github.com/takshdev/hotel-frontend',
     liveDemo: 'https://luxstay-hotels.vercel.app/',
     category: 'fullstack',
   },
@@ -87,7 +87,7 @@ const projects = [
     title: 'My Portfolio',
     description: 'Personal portfolio website built with Next.js and Tailwind CSS. Showcases skills, projects, contact options, and live deployment on Vercel. Includes animated sections, icon-based contact links, and a responsive design.',
     image: '/images/portfolio.png',
-    github: 'https://github.com/Taksh1213/my-portfolio',
+    github: 'https://github.com/takshdev/my-portfolio',
     liveDemo: 'https://taksh-dev.vercel.app/',
     category: 'frontend',
   },
@@ -177,7 +177,7 @@ export default function Home() {
                 <FaLinkedin aria-hidden="true" className="h-4 w-4 text-sky-400" /> LinkedIn
               </a>
               <a
-                href="https://github.com/Taksh1213"
+                href="https://github.com/takshdev"
                 target="_blank"
                 rel="noreferrer"
                 className="portfolio-social-link inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-900/80 px-4 py-2 text-sm text-slate-100 transition hover:border-sky-400 hover:text-sky-400"
@@ -224,7 +224,7 @@ export default function Home() {
                 </a>
 
                 <a
-                  href="https://github.com/Taksh1213"
+                  href="https://github.com/takshdev"
                   target="_blank"
                   rel="noreferrer"
                   className="portfolio-secondary inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-800 bg-slate-950/90 px-6 py-3 text-sm text-slate-100 transition hover:border-sky-400 hover:text-sky-400 shadow-sm"
@@ -460,7 +460,7 @@ export default function Home() {
             <FaLinkedin aria-hidden="true" className="h-4 w-4" />
           </a>
           <a
-            href="https://github.com/Taksh1213"
+            href="https://github.com/takshdev"
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub"

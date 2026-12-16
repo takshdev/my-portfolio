@@ -23,7 +23,7 @@ const freshifyProject = {
   title: 'Freshify — Online Grocery Store',
   description:
     'Built a grocery store with ASP.NET Core MVC, C#, Entity Framework Core, SQL Server, and Bootstrap. Customers can browse products, manage their cart, and place cash-on-delivery orders. The admin dashboard manages products, categories, orders, payments, and reviews.',
-  github: 'https://github.com/Taksh1213/Freshify',
+  github: 'https://github.com/takshdev/Freshify',
 };
 
 function SectionHeading({ icon: Icon, children }) {
